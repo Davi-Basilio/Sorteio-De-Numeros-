@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.google.com/?preview.text=a&categoryFilters=Appearance:%2FTheme%2FArt+Nouveau" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Sorteia cagada</title>
+    <link rel="icon" type="image/png" href="img/icone.jpg" />
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="container__conteudo">
+            <div class="container__informacoes">
+                <div class="container__texto">
+                    <h1>Sorteia<span class="container__texto-azul"> cagada</span></h1>
+
+                    <div class="container__campo">
+                        <label class="texto__paragrafo">Quantos numbers?</label>
+                        <input class="container__input" id="quantos" type="number" min="1">
+                    </div>
+                    
+                    <div class="container__campo">
+                        <label class="texto__paragrafo">Do número?</label>
+                        <input class="container__input" id="de" type="number" min="1">
+                    </div>
+                    
+                    <div class="container__campo">
+                        <label class="texto__paragrafo">Até o número?</label>
+                        <input class="container__input" id="ate" type="number" min="1">
+                    </div>
+                </div>
+                
+                <div class="chute container__botoes">
+                    <button onclick="tente()" id="btn-sortear" class="container__botao">Tente</button>
+                    <button onclick="reinicia()" id="btn-reiniciar" class="container__botao-desabilitado" >Di Novo</button>
+                </div>
+
+                <div class="container__texto" id="oqDeu">
+                    <label class="texto__paragrafo">O que deu?: Nada por enquanto</label>
+                </div>
+            </div>
+
+            <img src="img/Boponja.png" alt="Bob Calcula" class="container__bip-ponja" />
+        </div>
+    </div>
+
+    <script src="app.js" defer></script>
+</body>
+
+</html>
